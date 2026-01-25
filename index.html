@@ -103,5 +103,41 @@
       <button onclick="toggleLang()">RU / EN</button>
     </div>
   </header>  <section class="about" id="about">
-    Я начинающий веб-разработчик. Созда
-    
+    Я начинающий веб‑разработчик. Создаю сайты, работаю с видео и постоянно развиваю свои навыки в IT. Ниже — мои работы.
+  </section>  <section>
+    <h2 id="works">Мои работы</h2>
+    <div class="projects">
+      <div class="card"><iframe src="https://www.youtube.com/embed/KpeUXmTIUuQ"></iframe></div>
+      <div class="card"><iframe src="https://www.youtube.com/embed/aN2W4JRKhTY"></iframe></div>
+      <div class="card"><iframe src="https://www.youtube.com/embed/TlwRDIZKnOc"></iframe></div>
+      <div class="card"><iframe src="https://www.youtube.com/embed/cRumatSprfI"></iframe></div>
+      <div class="card"><iframe src="https://www.youtube.com/embed/IJQV8EpzCAI"></iframe></div>
+      <div class="card"><iframe src="https://www.youtube.com/embed/nG5uaU0ANJQ"></iframe></div>
+      <div class="card" style="display:flex;align-items:center;justify-content:center;font-size:20px;color:var(--accent)">4‑я работа — скоро 🚀</div>
+    </div>
+  </section>  <section>
+    <h2>Навыки</h2>
+    <div class="skills">
+      <div class="skill">HTML</div>
+      <div class="skill">CSS</div>
+      <div class="skill">JavaScript</div>
+      <div class="skill">Видеомонтаж</div>
+      <div class="skill">Дизайн</div>
+    </div>
+  </section>  <footer>
+    <p>📞 +996 507 049 (WhatsApp)</p>
+    <p>✈️ Telegram: <a href="https://t.me/HewsTM" target="_blank">@HewsTM</a></p>
+    <p>© 2026 Ишенбеков Ясир</p>
+  </footer>  <script>
+    let ru=true;
+    function toggleTheme(){document.body.classList.toggle('light')}
+    function toggleLang(){
+      ru=!ru;
+      document.getElementById('loc').innerText=ru?'г. Бишкек • школа №65':'Bishkek • School №65';
+      document.getElementById('works').innerText=ru?'Мои работы':'My works';
+      document.getElementById('about').innerText=ru?
+      'Я начинающий веб‑разработчик. Создаю сайты, работаю с видео и постоянно развиваю свои навыки в IT. Ниже — мои работы.':
+      'I am a beginner web developer. I create websites, work with video and constantly improve my IT skills.';
+    }
+  </script></body>
+</html>

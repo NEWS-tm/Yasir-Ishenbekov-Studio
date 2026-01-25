@@ -56,21 +56,10 @@ button{
   box-shadow:0 10px 30px rgba(0,0,0,.4);
 }
 
-h1{
-  font-size:48px;
-  margin:10px 0;
-}
+h1{font-size:48px;margin:10px 0}
+.subtitle{font-size:18px;opacity:.85}
 
-.subtitle{
-  font-size:18px;
-  opacity:.85;
-}
-
-.container{
-  max-width:1100px;
-  margin:auto;
-  padding:20px;
-}
+.container{max-width:1200px;margin:auto;padding:20px}
 
 .card{
   background:var(--card);
@@ -83,7 +72,7 @@ h1{
 
 .info{
   display:grid;
-  grid-template-columns:1fr 1fr 1fr;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
   gap:20px;
   margin-bottom:40px;
 }
@@ -94,9 +83,7 @@ h1{
   background:linear-gradient(145deg,rgba(255,255,255,.12),rgba(255,255,255,.02));
 }
 
-.info b{
-  color:var(--accent);
-}
+.info b{color:var(--accent)}
 
 .about{
   margin-bottom:40px;
@@ -107,9 +94,7 @@ h1{
   line-height:1.6;
 }
 
-.about b{
-  color:var(--accent);
-}
+.about b{color:var(--accent)}
 
 .videos{
   display:grid;
@@ -156,11 +141,6 @@ footer a{
   text-decoration:none;
   font-weight:700;
 }
-
-@media(max-width:800px){
-  h1{font-size:36px}
-  .info{grid-template-columns:1fr}
-}
 </style>
 </head>
 
@@ -171,80 +151,70 @@ footer a{
     <button onclick="toggleTheme()">🌙 / ☀️</button>
     <button onclick="toggleLang()">RU / EN</button>
   </div>
-
   <h1 id="title">Ишенбеков Ясир</h1>
   <div class="subtitle" id="subtitle">Персональное портфолио</div>
 </header>
 
 <div class="container">
-  <div class="card">
+<div class="card">
 
-    <div class="info">
-      <div><b id="i1">Город:</b><br>Бишкек</div>
-      <div><b id="i2">Школа:</b><br>ЭЭЛ №65</div>
-      <div><b id="i3">Направление:</b><br>IT / Разработка</div>
-    </div>
+<div class="info">
+  <div><b id="i1">Город:</b><br>Бишкек</div>
+  <div><b id="i2">Школа:</b><br>ЭЭЛ №65</div>
+  <div><b id="i3">Направление:</b><br>IT / Разработка</div>
+</div>
 
-    <div class="about" id="about">
-      Меня зовут <b>Ишенбеков Ясир</b>.  
-      Я ученик школы <b>ЭЭЛ №65</b> из города <b>Бишкек</b>.  
-      Интересуюсь технологиями, созданием сайтов и цифровыми проектами.  
-      Постоянно развиваю свои навыки и стремлюсь создавать современные и качественные работы.
-    </div>
+<div class="about" id="about">
+Меня зовут <b>Ишенбеков Ясир</b>. Я ученик школы <b>ЭЭЛ №65</b> из города <b>Бишкек</b>.  
+Интересуюсь IT, созданием сайтов и видеопроектами. Постоянно учусь, развиваюсь и собираю своё портфолио.
+</div>
 
-    <div class="videos">
-      <div class="video-card">
-        <iframe src="https://www.youtube.com/embed/KpeUXmTIUuQ" allowfullscreen></iframe>
-        <div class="video-title">Проект №1</div>
-      </div>
+<div class="videos">
+  <div class="video-card"><iframe src="https://www.youtube.com/embed/KpeUXmTIUuQ"></iframe><div class="video-title">Проект №1</div></div>
+  <div class="video-card"><iframe src="https://www.youtube.com/embed/aN2W4JRKhTY"></iframe><div class="video-title">Проект №2</div></div>
+  <div class="video-card"><iframe src="https://www.youtube.com/embed/TlwRDIZKnOc"></iframe><div class="video-title">Проект №3</div></div>
 
-      <div class="video-card">
-        <iframe src="https://www.youtube.com/embed/aN2W4JRKhTY" allowfullscreen></iframe>
-        <div class="video-title">Проект №2</div>
-      </div>
-    </div>
+  <div class="video-card"><iframe src="https://www.youtube.com/embed/cRumatSprfI"></iframe><div class="video-title">Проект №4</div></div>
+  <div class="video-card"><iframe src="https://www.youtube.com/embed/IJQV8EpzCAI"></iframe><div class="video-title">Проект №5</div></div>
+  <div class="video-card"><iframe src="https://www.youtube.com/embed/nG5uaU0ANJQ"></iframe><div class="video-title">Проект №6</div></div>
+</div>
 
-    <div class="soon" id="soon">
-      🚀 3-я работа — скоро
-    </div>
+<div class="soon" id="soon">
+🚀 Следующие проекты — скоро
+</div>
 
-  </div>
+</div>
 </div>
 
 <footer>
-  <p>📞 +996 507 049 (WhatsApp)</p>
-  <p>✈️ Telegram: <a href="https://t.me/HewsTM" target="_blank">@HewsTM</a></p>
-  <p>© 2026 Ishenbekov Yasir</p>
+<p>📞 +996 507 049 (WhatsApp)</p>
+<p>✈️ Telegram: <a href="https://t.me/HewsTM" target="_blank">@HewsTM</a></p>
+<p>© 2026 Ishenbekov Yasir</p>
 </footer>
 
 <script>
 let lang="ru";
-
-function toggleTheme(){
-  document.body.classList.toggle("light");
-}
-
+function toggleTheme(){document.body.classList.toggle("light");}
 function toggleLang(){
-  if(lang==="ru"){
-    lang="en";
-    title.innerText="Yasir Ishenbekov";
-    subtitle.innerText="Personal Portfolio";
-    i1.innerText="City:";
-    i2.innerText="School:";
-    i3.innerText="Field:";
-    about.innerHTML="My name is <b>Yasir Ishenbekov</b>. I am a student of <b>EEL No.65</b> from <b>Bishkek</b>. I am interested in technology, website creation and digital projects. I am constantly improving my skills and aiming to create modern, high-quality work.";
-    soon.innerText="🚀 3rd project — coming soon";
-  }else{
-    lang="ru";
-    title.innerText="Ишенбеков Ясир";
-    subtitle.innerText="Персональное портфолио";
-    i1.innerText="Город:";
-    i2.innerText="Школа:";
-    i3.innerText="Направление:";
-    about.innerHTML="Меня зовут <b>Ишенбеков Ясир</b>. Я ученик школы <b>ЭЭЛ №65</b> из города <b>Бишкек</b>. Интересуюсь технологиями, созданием сайтов и цифровыми проектами. Постоянно развиваю свои навыки и стремлюсь создавать современные и качественные работы.";
-    soon.innerText="🚀 3-я работа — скоро";
-  }
-}
+if(lang==="ru"){
+lang="en";
+title.innerText="Yasir Ishenbekov";
+subtitle.innerText="Personal Portfolio";
+i1.innerText="City:";
+i2.innerText="School:";
+i3.innerText="Field:";
+about.innerHTML="My name is <b>Yasir Ishenbekov</b>. I am a student of <b>EEL No.65</b> from <b>Bishkek</b>. I am interested in IT, website creation and video projects. I am constantly learning and building my portfolio.";
+soon.innerText="🚀 New projects coming soon";
+}else{
+lang="ru";
+title.innerText="Ишенбеков Ясир";
+subtitle.innerText="Персональное портфолио";
+i1.innerText="Город:";
+i2.innerText="Школа:";
+i3.innerText="Направление:";
+about.innerHTML="Меня зовут <b>Ишенбеков Ясир</b>. Я ученик школы <b>ЭЭЛ №65</b> из города <b>Бишкек</b>. Интересуюсь IT, созданием сайтов и видеопроектами. Постоянно учусь и развиваюсь.";
+soon.innerText="🚀 Следующие проекты — скоро";
+}}
 </script>
 
 </body>
